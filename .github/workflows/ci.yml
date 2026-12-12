@@ -28,4 +28,4 @@ jobs:
 
   ci:
     needs: ['integration-tests'] # Wait for integration tests so that all coverage reports are generated
-    uses: shlinkio/github-actions/.github/workflows/php-lib-ci.yml@main
+    uses: getshlink/github-actions/.github/workflows/php-lib-ci.yml@main

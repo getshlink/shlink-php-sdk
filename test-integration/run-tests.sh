@@ -1,4 +1,5 @@
 #!/usr/bin/env sh
+set -e
 
 if [ -z "${SHLINK_VERSION}" ]; then
   echo "SHLINK_VERSION not provided" >&2
